@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Weather app</title>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div id="centeringWrap">
+            <div id="container">
+                <div id="textContainer">
+                    <p id="appTitle">Weather App</p>
+                </div>
+            
+             <div id="searchBar">
+                    <input id="cityInput" type="text" placeholder="Type in a city name..">
+                    <button id="searchButton">search</button>
+                </div>
+                <div id="weatherInfo" class="weather-info hidden"></div>
+                <div id="errorMessage" class="error-message"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    </body>
+</html>
